@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  *, *::before, *::after { box-sizing: border-box; }
+  html { font-family: 'Outfit', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+  body { margin: 0; background: #0a0a0f; color: #f0effe; }
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: #111118; }
+  ::-webkit-scrollbar-thumb { background: #2c2c38; border-radius: 9999px; }
+  ::selection { background: rgba(124,109,250,0.3); color: #f0effe; }
+}
+
+@keyframes pulseDot {
+  0%, 100% { opacity: 0.3; transform: scale(0.8); }
+  50%       { opacity: 1;   transform: scale(1.2); }
+}
